@@ -1,63 +1,77 @@
 {
-  "generated_at": "2026-11-29T12:05:13+00:00",
+  "generated_at": "2026-11-30T13:53:00+00:00",
   "important": [
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
       "source": "TechCrunch AI",
-      "date": "2026-11-28T20:45:00+00:00",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      "date": "2026-11-30T13:47:50+00:00",
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed…"
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "date": "2026-11-28T17:46:47+00:00",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison",
-      "date": "2026-11-28T17:45:40+00:00",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very…"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "date": "2026-11-28T14:00:00+00:00",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-    },
-    {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
       "source": "The Verge AI",
-      "date": "2026-11-27T14:00:00+00:00",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]"
+      "date": "2026-11-30T13:14:30+00:00",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to…"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review",
+      "date": "2026-11-30T13:00:00+00:00",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but…"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "date": "2026-11-30T11:16:32+00:00",
+      "summary": "Edge AI in wonderland"
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Technology Review",
+      "date": "2026-11-30T10:00:00+00:00",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US.…"
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison",
+      "date": "2026-11-29T23:58:09+00:00",
+      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past…"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "date": "2026-11-29T21:54:57+00:00",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge AI",
+      "date": "2026-11-29T21:43:48+00:00",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees,…"
     }
   ],
   "practical": [
+    {
+      "title": "sqlite-utils 4.2.2",
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison",
+      "date": "2026-11-29T22:28:22+00:00",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite"
+    },
     {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "source": "The Verge AI",
       "date": "2026-11-28T18:54:58+00:00",
       "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]"
-    },
-    {
-      "title": "datasette-charts-pie 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "source": "Simon Willison",
-      "date": "2026-11-28T06:28:23+00:00",
-      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose. Tags:…"
-    },
-    {
-      "title": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "source": "Simon Willison",
-      "date": "2026-11-27T23:57:17+00:00",
-      "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of…"
     }
   ],
   "must_read": []
