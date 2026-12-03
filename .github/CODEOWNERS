@@ -1,0 +1,5 @@
+# Every change must be reviewed by the owner (enable branch protection "Require review from Code Owners").
+* @majid170653-debug
+/.github/ @majid170653-debug
+/LICENSE @majid170653-debug
+/SECURITY.md @majid170653-debug
