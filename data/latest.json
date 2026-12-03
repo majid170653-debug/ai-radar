@@ -1,64 +1,106 @@
 {
-  "generated_at": "2026-12-01T21:21:34+00:00",
+  "generated_at": "2026-12-03T02:31:44+00:00",
   "important": [
     {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "source": "Simon Willison",
-      "date": "2026-12-01T20:48:54+00:00",
-      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for…"
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge AI",
-      "date": "2026-12-01T20:45:10+00:00",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to…"
-    },
-    {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch AI",
-      "date": "2026-12-01T20:16:23+00:00",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+      "date": "2026-12-03T02:10:36+00:00",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
     },
     {
-      "title": "Meta’s Muse Charm is officially on sale",
-      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch AI",
-      "date": "2026-12-01T20:11:18+00:00",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+      "date": "2026-12-02T20:46:53+00:00",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
     },
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01T18:59:25+00:00",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
-    },
-    {
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "source": "The Verge AI",
-      "date": "2026-12-01T17:34:13+00:00",
-      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi.…"
-    },
-    {
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01T17:15:52+00:00",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI",
-      "date": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      "date": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "date": "2026-12-02T20:00:00+00:00",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-02T19:21:36+00:00",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment."
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge AI",
+      "date": "2026-12-02T19:01:43+00:00",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera…"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02T17:02:00+00:00",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02T16:55:23+00:00",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
     }
   ],
   "practical": [
+    {
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "source": "Simon Willison",
+      "date": "2026-12-02T23:59:03+00:00",
+      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts,…"
+    },
+    {
+      "title": "datasette 1.0a47",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "source": "Simon Willison",
+      "date": "2026-12-02T20:09:05+00:00",
+      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. You can now re-arrange the order in which columns are shown on the table in a way that mixes the…"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02T19:29:16+00:00",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+    },
+    {
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "Simon Willison",
+      "date": "2026-12-01T23:59:01+00:00",
+      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be…"
+    },
+    {
+      "title": "datasette 1.0a46",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "Simon Willison",
+      "date": "2026-12-01T23:08:10+00:00",
+      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format…"
+    },
+    {
+      "title": "ty 1.0",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "Simon Willison",
+      "date": "2026-12-01T21:53:09+00:00",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x…"
+    },
     {
       "title": "There’s a lot of open-source robotics data all of a sudden",
       "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
@@ -72,51 +114,23 @@
       "source": "TechCrunch AI",
       "date": "2026-12-01T17:45:00+00:00",
       "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
-    },
-    {
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01T16:01:24+00:00",
-      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-01T13:00:00+00:00",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities,…"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-01T12:00:00+00:00",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than…"
-    },
-    {
-      "title": "datasette 1.0a45",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "source": "Simon Willison",
-      "date": "2026-12-01T00:04:32+00:00",
-      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature. Here's what it looks like on a table:…"
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face",
-      "date": "2026-11-30T22:15:02+00:00",
-      "summary": "State of Open Source on Hugging Face: Fall 2026"
-    },
-    {
-      "title": "sqlite-utils 4.2.2",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "source": "Simon Willison",
-      "date": "2026-11-29T22:28:22+00:00",
-      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite"
     }
   ],
   "must_read": [
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02T13:00:00+00:00",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge AI",
+      "date": "2026-12-01T21:07:43+00:00",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet…"
+    },
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
@@ -130,13 +144,6 @@
       "source": "MIT Technology Review",
       "date": "2026-12-01T10:25:16+00:00",
       "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in…"
-    },
-    {
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "source": "The Verge AI",
-      "date": "2026-11-30T23:06:28+00:00",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research,…"
     }
   ]
 }
