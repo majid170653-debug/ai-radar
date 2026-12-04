@@ -1,64 +1,106 @@
 {
-  "generated_at": "2026-12-03T02:31:44+00:00",
+  "generated_at": "2026-12-04T04:28:00+00:00",
   "important": [
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch AI",
-      "date": "2026-12-03T02:10:36+00:00",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+      "date": "2026-12-04T00:35:52+00:00",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
     },
     {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "source": "TechCrunch AI",
-      "date": "2026-12-02T20:46:53+00:00",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+      "date": "2026-12-04T00:14:12+00:00",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
     },
     {
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "date": "2026-12-02T20:00:00+00:00",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "date": "2026-12-04T00:00:00+00:00",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "date": "2026-12-02T20:00:00+00:00",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-    },
-    {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "source": "Ars Technica AI",
-      "date": "2026-12-02T19:21:36+00:00",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment."
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "source": "The Verge AI",
-      "date": "2026-12-02T19:01:43+00:00",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera…"
+      "date": "2026-12-03T23:15:00+00:00",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate…"
     },
     {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-02T17:02:00+00:00",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge AI",
+      "date": "2026-12-03T22:59:14+00:00",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's…"
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch AI",
-      "date": "2026-12-02T16:55:23+00:00",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+      "date": "2026-12-03T22:22:38+00:00",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-03T21:38:30+00:00",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-03T19:59:55+00:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
     }
   ],
   "practical": [
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "date": "2026-12-03T23:59:21+00:00",
+      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (…"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI",
+      "date": "2026-12-03T20:22:46+00:00",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or…"
+    },
+    {
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "date": "2026-12-03T19:04:57+00:00",
+      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97…"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-03T14:20:33+00:00",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "date": "2026-12-03T14:00:00+00:00",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "date": "2026-12-03T12:00:00+00:00",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+    },
     {
       "title": "Datasette Charts: Datasette Advent Day 2",
       "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
@@ -72,78 +114,7 @@
       "source": "Simon Willison",
       "date": "2026-12-02T20:09:05+00:00",
       "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. You can now re-arrange the order in which columns are shown on the table in a way that mixes the…"
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-02T19:29:16+00:00",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
-    },
-    {
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "source": "Simon Willison",
-      "date": "2026-12-01T23:59:01+00:00",
-      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be…"
-    },
-    {
-      "title": "datasette 1.0a46",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-      "source": "Simon Willison",
-      "date": "2026-12-01T23:08:10+00:00",
-      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format…"
-    },
-    {
-      "title": "ty 1.0",
-      "link": "https://simonwillison.net/2026/Dec/1/ty/",
-      "source": "Simon Willison",
-      "date": "2026-12-01T21:53:09+00:00",
-      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x…"
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01T20:50:04+00:00",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01T17:45:00+00:00",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
     }
   ],
-  "must_read": [
-    {
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-02T13:00:00+00:00",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
-    },
-    {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge AI",
-      "date": "2026-12-01T21:07:43+00:00",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet…"
-    },
-    {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "Ars Technica AI",
-      "date": "2026-12-01T19:17:08+00:00",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway."
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-01T10:25:16+00:00",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in…"
-    }
-  ]
+  "must_read": []
 }
