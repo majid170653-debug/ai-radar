@@ -1,64 +1,92 @@
 {
-  "generated_at": "2026-12-10T18:26:33+00:00",
+  "generated_at": "2026-12-11T19:45:16+00:00",
   "important": [
     {
-      "title": "Cryptography for normies",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "source": "The Verge AI",
-      "date": "2026-12-10T17:37:01+00:00",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's…"
+      "date": "2026-12-11T19:00:00+00:00",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this…"
     },
     {
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica AI",
-      "date": "2026-12-10T17:25:57+00:00",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook."
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "date": "2026-12-10T17:06:40+00:00",
-      "summary": "Accurate, robust transcription for real-world audio"
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "source": "TechCrunch AI",
-      "date": "2026-12-10T16:39:55+00:00",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+      "date": "2026-12-11T16:10:27+00:00",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
     },
     {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "source": "TechCrunch AI",
-      "date": "2026-12-10T16:00:00+00:00",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+      "date": "2026-12-11T15:59:27+00:00",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     },
     {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "title": "The minimalist phones are starting to figure it out",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "source": "The Verge AI",
+      "date": "2026-12-11T15:00:00+00:00",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]"
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge AI",
+      "date": "2026-12-11T13:00:00+00:00",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]"
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "date": "2026-12-11T13:00:00+00:00",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\"…"
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "date": "2026-12-11T09:07:13+00:00",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the…"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "source": "TechCrunch AI",
-      "date": "2026-12-10T15:20:13+00:00",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "date": "2026-12-10T15:05:52+00:00",
-      "summary": "Training the next Olmo with Google Cloud TPUs"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "date": "2026-12-10T15:00:00+00:00",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+      "date": "2026-12-11T07:41:20+00:00",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
     }
   ],
   "practical": [
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison",
+      "date": "2026-12-11T08:30:19+00:00",
+      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library)…"
+    },
+    {
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "Simon Willison",
+      "date": "2026-12-10T23:29:13+00:00",
+      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the…"
+    },
+    {
+      "title": "sqlite-utils 4.3",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source": "Simon Willison",
+      "date": "2026-12-10T23:17:18+00:00",
+      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db \\ creatures…"
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-10T19:48:22+00:00",
+      "summary": "Panos Panay hints at smart glasses and various form factors."
+    },
     {
       "title": "Honoring human rights defenders",
       "link": "https://openai.com/index/honoring-human-rights-defenders",
@@ -86,50 +114,22 @@
       "source": "Simon Willison",
       "date": "2026-12-09T22:58:54+00:00",
       "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination…"
-    },
-    {
-      "title": "datasette-llama-server 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "source": "Simon Willison",
-      "date": "2026-12-09T22:49:53+00:00",
-      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API…"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-09T14:54:05+00:00",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher…"
-    },
-    {
-      "title": "Fraud prevention as a catalyst for growth",
-      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-09T14:22:13+00:00",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading…"
-    },
-    {
-      "title": "datasette 1.0a48",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "source": "Simon Willison",
-      "date": "2026-12-09T05:52:48+00:00",
-      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR. A much improved UI for creating restricted API tokens. I demonstrated…"
     }
   ],
   "must_read": [
     {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-09T20:04:30+00:00",
-      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-11T18:23:07+00:00",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a…"
     },
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "date": "2026-12-09T16:00:00+00:00",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-11T16:05:06+00:00",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
     }
   ]
 }
