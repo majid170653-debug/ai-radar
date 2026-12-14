@@ -1,64 +1,78 @@
 {
-  "generated_at": "2026-12-13T17:55:39+00:00",
+  "generated_at": "2026-12-14T19:29:47+00:00",
   "important": [
     {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-13T16:00:00+00:00",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "date": "2026-12-14T20:00:00+00:00",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-12T20:50:56+00:00",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-12T18:00:00+00:00",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-12T17:27:55+00:00",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November."
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
       "source": "The Verge AI",
-      "date": "2026-12-12T17:24:57+00:00",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…"
+      "date": "2026-12-14T19:00:00+00:00",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click…"
     },
     {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
       "source": "The Verge AI",
-      "date": "2026-12-12T12:00:00+00:00",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI…"
+      "date": "2026-12-14T18:32:19+00:00",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg…"
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-12T00:11:21+00:00",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+      "title": "The AI clone economy",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-14T18:07:49+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in…"
     },
     {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "date": "2026-12-14T18:00:00+00:00",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
       "source": "The Verge AI",
-      "date": "2026-12-11T23:13:05+00:00",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only…"
+      "date": "2026-12-14T17:37:01+00:00",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to…"
+    },
+    {
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-14T17:00:04+00:00",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge AI",
+      "date": "2026-12-14T17:00:00+00:00",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI…"
     }
   ],
   "practical": [
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge AI",
+      "date": "2026-12-14T18:16:12+00:00",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the…"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison",
+      "date": "2026-12-13T23:45:15+00:00",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a…"
+    },
     {
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
@@ -72,43 +86,22 @@
       "source": "Simon Willison",
       "date": "2026-12-12T23:35:39+00:00",
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of…"
-    },
-    {
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "Simon Willison",
-      "date": "2026-12-11T23:52:35+00:00",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent, so you…"
-    },
-    {
-      "title": "datasette-graphql 3.2a0",
-      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "source": "Simon Willison",
-      "date": "2026-12-11T21:16:05+00:00",
-      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video. Tags: datasette, graphql"
     }
   ],
   "must_read": [
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-14T10:00:00+00:00",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…"
+    },
     {
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "source": "TechCrunch AI",
       "date": "2026-12-13T15:00:00+00:00",
       "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge AI",
-      "date": "2026-12-12T19:13:02+00:00",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…"
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-11T18:23:07+00:00",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a…"
     }
   ]
 }
