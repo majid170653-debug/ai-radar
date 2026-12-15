@@ -1,107 +1,163 @@
 {
-  "generated_at": "2026-12-14T19:29:47+00:00",
+  "generated_at": "2026-12-15T23:20:20+00:00",
   "important": [
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "date": "2026-12-14T20:00:00+00:00",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "title": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "source": "The Verge AI",
-      "date": "2026-12-14T19:00:00+00:00",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click…"
+      "date": "2026-12-15T21:45:14+00:00",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]"
     },
     {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15T21:34:10+00:00",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
       "source": "The Verge AI",
-      "date": "2026-12-14T18:32:19+00:00",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg…"
+      "date": "2026-12-15T21:09:49+00:00",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks…"
     },
     {
-      "title": "The AI clone economy",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-14T18:07:49+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in…"
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15T20:49:47+00:00",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session."
     },
     {
-      "title": "Meet Skydive",
-      "link": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "date": "2026-12-14T18:00:00+00:00",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15T20:28:45+00:00",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
     },
     {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15T19:48:51+00:00",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
       "source": "The Verge AI",
-      "date": "2026-12-14T17:37:01+00:00",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to…"
+      "date": "2026-12-15T18:46:25+00:00",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]"
     },
     {
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "source": "Ars Technica AI",
-      "date": "2026-12-14T17:00:04+00:00",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
-    },
-    {
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
       "source": "The Verge AI",
-      "date": "2026-12-14T17:00:00+00:00",
-      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI…"
+      "date": "2026-12-15T18:12:17+00:00",
+      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI…"
     }
   ],
   "practical": [
     {
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-15T18:49:20+00:00",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
+    },
+    {
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
       "source": "The Verge AI",
-      "date": "2026-12-14T18:16:12+00:00",
-      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the…"
+      "date": "2026-12-15T12:00:00+00:00",
+      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen.…"
     },
     {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "source": "Simon Willison",
-      "date": "2026-12-13T23:45:15+00:00",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a…"
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15T12:00:00+00:00",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
     },
     {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "source": "Simon Willison",
-      "date": "2026-12-12T23:54:53+00:00",
-      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…"
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "date": "2026-12-15T06:00:00+00:00",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
     },
     {
-      "title": "datasette-auth-atproto 0.1",
-      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15T00:46:47+00:00",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "source": "Simon Willison",
-      "date": "2026-12-12T23:35:39+00:00",
-      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of…"
+      "date": "2026-12-14T23:52:55+00:00",
+      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns…"
+    },
+    {
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "date": "2026-12-14T23:01:10+00:00",
+      "summary": "AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge…"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-14T19:32:28+00:00",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
     }
   ],
   "must_read": [
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "date": "2026-12-15T19:00:00+00:00",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety…"
+    },
+    {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "date": "2026-12-15T18:00:00+00:00",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "source": "Simon Willison",
+      "date": "2026-12-15T15:58:40+00:00",
+      "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing)…"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "date": "2026-12-14T18:00:00+00:00",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "date": "2026-12-14T12:00:00+00:00",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+    },
     {
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "source": "MIT Technology Review",
       "date": "2026-12-14T10:00:00+00:00",
       "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…"
-    },
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-13T15:00:00+00:00",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
     }
   ]
 }
