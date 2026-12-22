@@ -1,64 +1,99 @@
 {
-  "generated_at": "2026-12-21T10:45:38+00:00",
+  "generated_at": "2026-12-22T10:23:43+00:00",
   "important": [
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "source": "The Verge AI",
-      "date": "2026-12-21T02:03:04+00:00",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its…"
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-21T01:00:00+00:00",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T21:48:42+00:00",
-      "summary": "\"If it replaces human creativity, then there's a problem.\""
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T21:05:06+00:00",
-      "summary": "The House could take up the bill on Monday."
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T17:26:34+00:00",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T16:10:00+00:00",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
-    },
-    {
-      "title": "Quoting Maciej Cegłowski",
-      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "source": "Simon Willison",
-      "date": "2026-12-19T21:53:24+00:00",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities…"
+      "date": "2026-12-21T23:47:39+00:00",
+      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic…"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "source": "The Verge AI",
-      "date": "2026-12-19T15:00:00+00:00",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+      "date": "2026-12-21T23:05:26+00:00",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the…"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-21T21:55:48+00:00",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-21T21:44:38+00:00",
+      "summary": "Developers are turning free data export into shareable cards."
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-21T21:35:40+00:00",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    },
+    {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-21T21:08:03+00:00",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica AI",
+      "date": "2026-12-21T20:29:59+00:00",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-21T19:30:00+00:00",
+      "summary": "Pricing will remain the same for both models."
     }
   ],
   "practical": [
+    {
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source": "Simon Willison",
+      "date": "2026-12-21T20:27:51+00:00",
+      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files can be attached to existing rows, or you can…"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-21T20:14:47+00:00",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-21T18:13:37+00:00",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "date": "2026-12-21T17:08:49+00:00",
+      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-21T17:00:00+00:00",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+    },
     {
       "title": "The Web Component (Datasette Advent Day 20)",
       "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -72,36 +107,43 @@
       "source": "The Verge AI",
       "date": "2026-12-20T11:59:15+00:00",
       "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left…"
-    },
-    {
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "source": "Simon Willison",
-      "date": "2026-12-19T23:56:01+00:00",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also…"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-19T20:43:28+00:00",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "date": "2026-12-19T13:00:00+00:00",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone…"
     }
   ],
   "must_read": [
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison",
+      "date": "2026-12-21T23:59:32+00:00",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable…"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-21T19:26:41+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated…"
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge AI",
+      "date": "2026-12-21T15:00:00+00:00",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our…"
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
-      "date": "2026-12-19T20:05:57+00:00",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+      "date": "2026-12-21T14:34:10+00:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge AI",
+      "date": "2026-12-21T12:00:00+00:00",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang…"
     }
   ]
 }
