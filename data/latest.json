@@ -1,64 +1,85 @@
 {
-  "generated_at": "2026-12-22T10:23:43+00:00",
+  "generated_at": "2026-12-23T10:17:38+00:00",
   "important": [
     {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "source": "Simon Willison",
-      "date": "2026-12-21T23:47:39+00:00",
-      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic…"
+      "date": "2026-12-22T23:53:09+00:00",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude"
     },
     {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "source": "The Verge AI",
-      "date": "2026-12-21T23:05:26+00:00",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the…"
+      "date": "2026-12-22T22:54:35+00:00",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year,…"
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "TechCrunch AI",
-      "date": "2026-12-21T21:55:48+00:00",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+      "date": "2026-12-22T21:13:30+00:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
     },
     {
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "source": "Ars Technica AI",
-      "date": "2026-12-21T21:44:38+00:00",
-      "summary": "Developers are turning free data export into shareable cards."
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch AI",
-      "date": "2026-12-21T21:35:40+00:00",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+      "date": "2026-12-22T20:43:51+00:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
     },
     {
-      "title": "When AI can outthink us, what still makes humans special?",
-      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "date": "2026-12-22T19:43:10+00:00",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their…"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "date": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
       "source": "Ars Technica AI",
-      "date": "2026-12-21T21:08:03+00:00",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+      "date": "2026-12-22T17:20:26+00:00",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
     },
     {
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "source": "Ars Technica AI",
-      "date": "2026-12-21T20:29:59+00:00",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "source": "TechCrunch AI",
-      "date": "2026-12-21T19:30:00+00:00",
-      "summary": "Pricing will remain the same for both models."
+      "date": "2026-12-22T16:41:50+00:00",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
     }
   ],
   "practical": [
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source": "Simon Willison",
+      "date": "2026-12-22T23:58:27+00:00",
+      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with…"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison",
+      "date": "2026-12-22T23:57:20+00:00",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "Simon Willison",
+      "date": "2026-12-22T23:49:26+00:00",
+      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread…"
+    },
     {
       "title": "Datasette Files (Datasette Advent Day 21)",
       "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
@@ -93,23 +114,16 @@
       "source": "TechCrunch AI",
       "date": "2026-12-21T17:00:00+00:00",
       "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
-    },
-    {
-      "title": "The Web Component (Datasette Advent Day 20)",
-      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "source": "Simon Willison",
-      "date": "2026-12-20T22:50:17+00:00",
-      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and…"
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "date": "2026-12-20T11:59:15+00:00",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left…"
     }
   ],
   "must_read": [
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-22T10:00:00+00:00",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam…"
+    },
     {
       "title": "Quoting Artificial Analysis",
       "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
