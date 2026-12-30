@@ -1,73 +1,101 @@
 {
-  "generated_at": "2026-12-29T11:12:39+00:00",
+  "generated_at": "2026-12-30T10:53:01+00:00",
   "important": [
+    {
+      "title": "Jarvis",
+      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "date": "2026-12-30T01:28:11+00:00",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms"
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison",
+      "date": "2026-12-30T01:19:23+00:00",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency.…"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-30T00:02:26+00:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29T20:15:00+00:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29T16:05:00+00:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "date": "2026-12-29T13:57:14+00:00",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December…"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "date": "2026-12-29T13:00:00+00:00",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over…"
+    },
     {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "The Verge AI",
       "date": "2026-12-29T11:11:29+00:00",
       "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable,…"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-28T22:30:28+00:00",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-28T21:27:00+00:00",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge AI",
-      "date": "2026-12-28T15:13:10+00:00",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our…"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica AI",
-      "date": "2026-12-28T13:00:38+00:00",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge AI",
-      "date": "2026-12-28T13:00:00+00:00",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]"
-    },
-    {
-      "title": "The AI race to where?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge AI",
-      "date": "2026-12-28T12:00:00+00:00",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards…"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-27T22:15:00+00:00",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
     }
   ],
   "practical": [
     {
-      "title": "Publishing Git repos with a static site generator",
-      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29T23:23:56+00:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
       "source": "Simon Willison",
-      "date": "2026-12-27T12:25:25+00:00",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP.…"
+      "date": "2026-12-29T20:24:35+00:00",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.…"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29T15:45:00+00:00",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "date": "2026-12-29T13:00:00+00:00",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data…"
     }
   ],
   "must_read": [
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "date": "2026-12-29T22:44:41+00:00",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're…"
+    },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
