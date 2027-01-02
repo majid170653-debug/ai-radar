@@ -1,6 +1,41 @@
 {
-  "generated_at": "2027-01-01T11:16:11+00:00",
+  "generated_at": "2027-01-02T10:30:59+00:00",
   "important": [
+    {
+      "title": "No more trivial problems",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "source": "Simon Willison",
+      "date": "2027-01-02T09:01:52+00:00",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags:…"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "date": "2027-01-01T21:08:31+00:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands…"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "date": "2027-01-01T16:56:47+00:00",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and…"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "date": "2027-01-01T13:00:00+00:00",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model…"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica AI",
+      "date": "2027-01-01T12:00:59+00:00",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
     {
       "title": "Quoting Ben Collins",
       "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
@@ -21,57 +56,29 @@
       "source": "TechCrunch AI",
       "date": "2026-12-31T19:27:58+00:00",
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-31T18:30:00+00:00",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-    },
-    {
-      "title": "2026’s biggest power play",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge AI",
-      "date": "2026-12-31T12:00:00+00:00",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…"
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge AI",
-      "date": "2026-12-30T14:28:47+00:00",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the…"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge AI",
-      "date": "2026-12-30T13:00:00+00:00",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius,…"
-    },
-    {
-      "title": "Quoting Helen Toner",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "source": "Simon Willison",
-      "date": "2026-12-30T12:44:22+00:00",
-      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner, responding to Google's…"
     }
   ],
   "practical": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "date": "2027-01-01T23:58:18+00:00",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by…"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "date": "2027-01-01T18:00:00+00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+    },
     {
       "title": "unkernel",
       "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
       "source": "Simon Willison",
       "date": "2026-12-31T23:47:39+00:00",
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS. I've previously experimented with v86 for running Linux in WebAssembly, but that project…"
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-30T15:27:00+00:00",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
     }
   ],
   "must_read": []
